@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F7FC">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Activity Tracker"
+            android:textSize="27sp"
+            android:textStyle="bold"
+            android:textColor="#1769AA"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Track your daily physical activity"
+            android:textSize="15sp"
+            android:textColor="#68778A"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="25dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Daily Steps"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#1769AA"/>
+
+        <EditText
+            android:id="@+id/etSteps"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter steps"
+            android:inputType="number"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Walking Distance (km)"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#1769AA"
+            android:layout_marginTop="20dp"/>
+
+        <EditText
+            android:id="@+id/etDistance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter distance"
+            android:inputType="numberDecimal"/>
+
+        <Button
+            android:id="@+id/btnCalculate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Calculate Activity"
+            android:backgroundTint="#1769AA"
+            android:layout_marginTop="25dp"/>
+
+        <TextView
+            android:id="@+id/tvStepsResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Steps: --"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#172B4D"
+            android:background="#FFFFFF"
+            android:padding="18dp"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:id="@+id/tvDistanceResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Distance: -- km"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#172B4D"
+            android:background="#FFFFFF"
+            android:padding="18dp"
+            android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:id="@+id/tvCaloriesResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Estimated Calories: -- kcal"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#172B4D"
+            android:background="#FFFFFF"
+            android:padding="18dp"
+            android:layout_marginTop="10dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
